@@ -1,0 +1,7 @@
+LIBRARY user32
+EXPORTS
+UpdateLayeredWindow
+SetProcessDpiAwarenessContext
+SetProcessDPIAware
+GetDpiForWindow
+PrivateExtractIconsW
